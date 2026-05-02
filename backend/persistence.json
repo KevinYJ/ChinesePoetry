@@ -1,0 +1,406 @@
+{
+  "users": [
+    {
+      "id": "49d627e5-3a86-4a9f-9adb-cfc7867ec66b",
+      "name": "Dad",
+      "avatar": "👩‍🏫",
+      "passwordHash": "9ca5f6f806badb35bcd42d44e96400c6ea787b78c8210b190da877d35dc2deffc048f6e2e4abf9c699f3b2cd796977bd343e972452c182de5972a60741cc3029",
+      "salt": "b5d154de8929501fe32b81bd46235ee8",
+      "role": "parent",
+      "children": [
+        "cf63b6b6-5edd-4a8c-a5bc-a2e367a1b31f"
+      ]
+    },
+    {
+      "id": "cf63b6b6-5edd-4a8c-a5bc-a2e367a1b31f",
+      "name": "Son",
+      "avatar": "🧒",
+      "passwordHash": "f44b018818a7c32e3fe4b4f414cd53cf8930d88e06397b5eb06322b3d022d9717fc35c247d353b990db5bbb2e93392148ac25cc99461dbc985d9998746203cec",
+      "salt": "190bb47e91e28178dc089055cbb817b9",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "ae350cd3-a14d-4d7b-94bd-6da21b311f99",
+      "name": "K",
+      "avatar": "👩‍🏫",
+      "passwordHash": "0aedfe2964bbe1241f37d41b21df27430832d9e2bdb37b2ae9da08f6ff44152172602cb8ec36eb650502cadc40685ff111a11110f4d779b6a4dd5a7a3e4ad92b",
+      "salt": "3d25ab6a73405f40dac68002573e583e",
+      "role": "parent",
+      "children": [
+        "75e34c30-bc4d-4475-8e36-195152eacb49",
+        "f5221ba9-ce20-4f74-95c8-8b2596806edb",
+        "dfde4e15-1488-45ef-8e4e-7747a23d1981"
+      ]
+    },
+    {
+      "id": "102084ab-12a2-40cb-80f9-3abd128d4f5b",
+      "name": "MomTest",
+      "avatar": "👩‍🏫",
+      "passwordHash": "dd280aa6757ffa6fae024b4309619df035f372d3a581e38008e339a51c426870a8e9bbfda4bcd7919fe8df63613259b8ce5b43d3939e48ffa08acacbb28349e8",
+      "salt": "79d10e55596fab3783fd7e504e73a4b6",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "5ac160b5-cc58-4a82-a654-927bce90764b",
+      "name": "GrandpaTest",
+      "avatar": "👩‍🏫",
+      "passwordHash": "faf9da3adc58572b3187ebe99dc6689952f093812335fd06e97cc18b2d4b3caee453e51d6963cab6915c88e0c9c1771ac3d63f16254f8ea248c55fd8db31fed0",
+      "salt": "8125088a293c8a8492f80526e9f581e6",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "f0e4a51a-02b5-4f28-9b00-0a34c0540b44",
+      "name": "VerifyGrandpa",
+      "avatar": "👩‍🏫",
+      "passwordHash": "7d0b28a35b26058f59758211b2d3a15a4d37e0b98c0de9e3b518c087ce174b24cded2fed60f3fea127cf11e7e860940e46ede0858d66a6e77d0f41e88041475a",
+      "salt": "1e40f89c0ba4c25c5b64c111a8187a2a",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "304e152f-52e1-4b45-b710-e8f0eb1bdc76",
+      "name": "GrandpaFinal",
+      "avatar": "👩‍🏫",
+      "passwordHash": "afc221e013c37fec9044cbc3d79925f5f37937318dd7f18d500a5f4c1fbe062c318b27b91794c15ded4b67ae6890e20ad01750301fe41ab935b88af744446467",
+      "salt": "1d6a161907cb517cdf90987f9e832b78",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "a86914b1-bd89-43c9-bb4c-31ed6e4c0592",
+      "name": "ParentTest",
+      "avatar": "👩‍🏫",
+      "passwordHash": "7922dd596f16761fa6bfbb6a46920540e06e9156058f4da5f483e90d51008588ef168ea0043e6f5322889115054582af5c4994033074fd4e2deea43f426343bb",
+      "salt": "c65886a0a8529f31a385655971e67b3a",
+      "role": "parent",
+      "children": [
+        "9e6da218-861e-458f-b0d8-2f9c1aa0854f"
+      ]
+    },
+    {
+      "id": "9e6da218-861e-458f-b0d8-2f9c1aa0854f",
+      "name": "Alice",
+      "avatar": "🧒",
+      "passwordHash": "0ff9daeab6ea9842cf3b5031556823c5265bff3c88c98a7e49628c772aa8d97bd801ca4f1fb2f91b520e9a16dff64640e35dd3577ebdba425eaf328be7e8fecc",
+      "salt": "62235adf4ce42349ca29b4c9a645ab53",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "f914b5d6-a471-43c2-be76-0aba00e5323b",
+      "name": "DadTest",
+      "avatar": "👩‍🏫",
+      "passwordHash": "2951ca92ac0c131cb3bf8992b9029f775b5ecf0e5bd4d12080faec7c216482e090c9d9fca1749a174c14e8e0865a3b27f02c3650a0e595246050b25e49d9a02d",
+      "salt": "5680d864873e44b79939b91cff85c2fc",
+      "role": "parent",
+      "children": [
+        "39de5cf2-146e-496f-905f-a53b64152cb3"
+      ]
+    },
+    {
+      "id": "39de5cf2-146e-496f-905f-a53b64152cb3",
+      "name": "ChildTest",
+      "avatar": "🧒",
+      "passwordHash": "b310822facf4fbff0dd960f1fb8aef0837058eaa4f5312cb612878f86ebae10fb4f314bc80f431f385126515c25a66f714b12438998e3c4ed9aec21d560b0687",
+      "salt": "3bdd014be5ee721c01486ff672d9003d",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "725d6850-3ddd-43d1-af18-cc8c6ccd57e8",
+      "name": "VerifiedDad",
+      "avatar": "👩‍🏫",
+      "passwordHash": "344306b94b6ff3bf658112ecfb34b5d0b0fbb992c936698590d0f8a6d623ad0ed93dfab389d80f8ea82e03867df298d13995fb30608c3bfa1f25b035e0be6b36",
+      "salt": "aa41ce8534516927cc2f117491100da4",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "ac045f4f-239d-469d-a09f-dd382ee0b438",
+      "name": "User999",
+      "avatar": "👩‍🏫",
+      "passwordHash": "6f82c75c409640a00d1e8a0cb1ec05699077cb88423b885efe4109250cc7b348ea3215d05d6800407cb32d11cd98b493e811dc59b582f3305fb4e28f7882bb94",
+      "salt": "fea03c99ba810b526e2277a4fb248810",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "9722ef3b-21f4-402e-9b27-1512b2a6d738",
+      "name": "dad",
+      "avatar": "👨",
+      "passwordHash": "babc0aae24cdff550d87b37e7a1b98a3932b8c89761cfafbba253907cbd21c11577252117f7e7caadd00cba157be8c656c127c75e9c78b06c8f7e069d5cf19d8",
+      "salt": "9eb80cf6001365ad9fbae45bbc16c4ad",
+      "role": "parent",
+      "children": [],
+      "parentRole": "dad"
+    },
+    {
+      "id": "740593b1-bfc6-4617-b987-d88e5e66437d",
+      "name": "dad_test_name",
+      "avatar": "👩‍🏫",
+      "passwordHash": "03729a138e4a68df1a3d0e82612e8d35a50e05809ef9213bce45c8852af0b776a7366039f19d47ad6fb4db65405bf2f7412f450669236366106bb3ed5ce51465",
+      "salt": "55cf997551e69fee20a1c219c6d08e33",
+      "role": "parent",
+      "children": []
+    },
+    {
+      "id": "3770f31b-e096-45df-8c69-7beda9fc6933",
+      "name": "LimitParent",
+      "avatar": "👨",
+      "passwordHash": "2e8a4385e85ab227901230f37ada150f711b89e0bf5b830c5f46a212c73be20f56e978254d6efc68cd602251b48fe883bd5b3638b442fe37638800b4487213cf",
+      "salt": "a14c51a64f0b0700f87f4dc6db1a59c9",
+      "role": "parent",
+      "children": [
+        "8fdceba9-6c6f-468e-927d-af32756c7ea3"
+      ],
+      "parentRole": "dad"
+    },
+    {
+      "id": "8fdceba9-6c6f-468e-927d-af32756c7ea3",
+      "name": "C1",
+      "nickname": "Dragon",
+      "gender": "",
+      "avatar": "👦",
+      "passwordHash": "2b816d01cd85671df65385205b9ba43cba4aaf794389d16e7e032db2c763c5abfdfae1212afe3ccbdd91e6d8a8a7e2a053113cf3fd09f601287fec6e291a1aa0",
+      "salt": "53b86eb085c3a55f54d53c2aeff02288",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "f4f4c011-5a19-45de-96fb-c633942a130f",
+      "name": "StrictGenderParent",
+      "avatar": "👩",
+      "passwordHash": "2bc2f7543aa2fa52acdffdd7a76e755acb2003b99b1f4674c9147e3937865a780773cc33a385e82366f572021d54060c014650031f1a09e7fac5adf6c939aed4",
+      "salt": "05e5f1af5b215cfc08191c5aad6a7959",
+      "role": "parent",
+      "children": [
+        "56b1f830-16e0-480d-932a-4d739cc54f0f"
+      ],
+      "parentRole": "mom"
+    },
+    {
+      "id": "56b1f830-16e0-480d-932a-4d739cc54f0f",
+      "name": "Kid1",
+      "nickname": "Kid1",
+      "gender": "boy",
+      "avatar": "👦",
+      "passwordHash": "c2864cf547ed99729ba9f8150ea0aed46c8485e7881ef43ad6b5b0fd64ae0524d7670e78064e1d146ccc7bd136423187e553d29435724312cf8d942f55fe4a29",
+      "salt": "24e0ac51c67a313061bfe02077032134",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "75e34c30-bc4d-4475-8e36-195152eacb49",
+      "name": "KK",
+      "nickname": "KK",
+      "gender": "boy",
+      "avatar": "👦",
+      "passwordHash": "c03d54daa8ebbf5dfdd0477ea4aeaf011ce334f40c6e9c582140c6d9b8acdf8342a58836b4c2af9365ad3ac080a97e29525c8114e3721661045eab9a1441faf0",
+      "salt": "33be69d7ebb399872272886dbbe7369c",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "f5221ba9-ce20-4f74-95c8-8b2596806edb",
+      "name": "dd",
+      "nickname": "dd",
+      "gender": "girl",
+      "avatar": "👧",
+      "passwordHash": "9b3c7850ed15bbb23e04211b3663b7d471d2f00c4208aafd5da0e36f20d32943e9158df67a0d8917e9101d3f3435371ab9afa9934f92a221c1a6d30cb9275cdc",
+      "salt": "cab8162d51bd303cb61154611431ae68",
+      "role": "child",
+      "children": []
+    },
+    {
+      "id": "dfde4e15-1488-45ef-8e4e-7747a23d1981",
+      "name": "aa",
+      "nickname": "da",
+      "gender": "girl",
+      "avatar": "👧",
+      "passwordHash": "81d43b1414d6eac8e67ce76f0ee8f822be2ae1f7e61c7a17c77eb1a7cf0a5916170550f1df08757875c088e200bbdaaebaf6397a43235472352c2f8c12890c6c",
+      "salt": "b11782d4f036030fbeb97b46594d7094",
+      "role": "child",
+      "children": []
+    }
+  ],
+  "userData": {
+    "49d627e5-3a86-4a9f-9adb-cfc7867ec66b": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "cf63b6b6-5edd-4a8c-a5bc-a2e367a1b31f": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "ae350cd3-a14d-4d7b-94bd-6da21b311f99": {
+      "progress": {
+        "1": {
+          "poemId": "1",
+          "repetitionCount": 0,
+          "interval": 1,
+          "easeFactor": 2.1799999999999997,
+          "nextReviewDate": 1768351968357,
+          "lastReviewDate": 1768265568357
+        }
+      },
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1,
+        "likes": [
+          "1"
+        ]
+      }
+    },
+    "102084ab-12a2-40cb-80f9-3abd128d4f5b": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "5ac160b5-cc58-4a82-a654-927bce90764b": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "f0e4a51a-02b5-4f28-9b00-0a34c0540b44": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "304e152f-52e1-4b45-b710-e8f0eb1bdc76": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "a86914b1-bd89-43c9-bb4c-31ed6e4c0592": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "9e6da218-861e-458f-b0d8-2f9c1aa0854f": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "f914b5d6-a471-43c2-be76-0aba00e5323b": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "39de5cf2-146e-496f-905f-a53b64152cb3": {
+      "progress": {
+        "1": {
+          "poemId": "1",
+          "repetitionCount": 1,
+          "interval": 1,
+          "easeFactor": 2.6,
+          "nextReviewDate": 1768346803598,
+          "lastReviewDate": 1768260403598
+        }
+      },
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "725d6850-3ddd-43d1-af18-cc8c6ccd57e8": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "ac045f4f-239d-469d-a09f-dd382ee0b438": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "9722ef3b-21f4-402e-9b27-1512b2a6d738": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "740593b1-bfc6-4617-b987-d88e5e66437d": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "3770f31b-e096-45df-8c69-7beda9fc6933": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "8fdceba9-6c6f-468e-927d-af32756c7ea3": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "f4f4c011-5a19-45de-96fb-c633942a130f": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "56b1f830-16e0-480d-932a-4d739cc54f0f": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "75e34c30-bc4d-4475-8e36-195152eacb49": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "f5221ba9-ce20-4f74-95c8-8b2596806edb": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    },
+    "dfde4e15-1488-45ef-8e4e-7747a23d1981": {
+      "progress": {},
+      "preferences": {
+        "favoriteTags": [],
+        "targetDifficulty": 1
+      }
+    }
+  }
+}

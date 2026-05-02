@@ -1,0 +1,123 @@
+[
+    {
+        "id": "1",
+        "title": "静夜思",
+        "dynasty": "唐",
+        "author": "李白",
+        "content": [
+            "床前明月光，",
+            "疑是地上霜。",
+            "举头望明月，",
+            "低头思故乡。"
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Nostalgia",
+            "Kids"
+        ],
+        "difficulty": 1,
+        "translation": "Moonlight before my bed, Could it be frost on the ground? I lift my head and see the moon, I lower my head and pine for home.",
+        "explanation": {
+            "background": "这首诗是李白在客居他乡时所作。当时诗人远离故乡，夜深人静时，看到皎洁的月光洒在床前，勾起了对家乡的深深思念。",
+            "annotation": "床：指井栏，古代井栏形似床。疑：好像。举头：抬头。",
+            "appreciation": "全诗语言质朴自然，意境深远。诗人通过'明月'这一意象，将个人的思乡之情表达得淋漓尽致。'疑是地上霜'一句，将月光比作霜，既写出了月光的皎洁，也暗示了诗人内心的凄凉。最后两句动作描写，'举头'与'低头'的对比，将思乡之情推向高潮。",
+            "theme": "表达了诗人客居他乡时对故乡深切的思念之情，体现了中国传统文化中'月圆人团圆'的情感寄托。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1532693322450-2cb5c511067d?w=800",
+                "https://images.unsplash.com/photo-1509023464722-18d996393ca8?w=800"
+            ],
+            "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        }
+    },
+    {
+        "id": "2",
+        "title": "春晓",
+        "dynasty": "唐",
+        "author": "孟浩然",
+        "content": [
+            "春眠不觉晓，",
+            "处处闻啼鸟。",
+            "夜来风雨声，",
+            "花落知多少。"
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Spring",
+            "Kids"
+        ],
+        "difficulty": 1,
+        "translation": "In spring one sleeps, unaware of dawn; everywhere one hears singing birds. In the night came the sound of wind and rain; who knows how many flowers have fallen?",
+        "explanation": {
+            "background": "这是孟浩然的代表作之一，创作于春天的早晨。诗人从睡梦中醒来，听到窗外鸟鸣声声，想起昨夜的风雨，不禁感叹春光易逝。",
+            "annotation": "晓：天亮，早晨。闻：听到。啼鸟：鸟的叫声。夜来：昨夜。知多少：不知有多少。",
+            "appreciation": "这首诗描绘了一个春天早晨的情景，语言清新自然，意境优美。诗人不直接描写春景，而是通过听觉（鸟鸣、风雨声）来表现，给读者留下了丰富的想象空间。'花落知多少'一句，既是对春光易逝的感叹，也体现了诗人对自然的细腻观察和深切感受。",
+            "theme": "表达了诗人对春天美景的喜爱，同时也流露出对时光流逝、春光易逝的淡淡惋惜之情。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800",
+                "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800"
+            ]
+        }
+    },
+    {
+        "id": "3",
+        "title": "登鹳雀楼",
+        "dynasty": "唐",
+        "author": "王之涣",
+        "content": [
+            "白日依山尽，",
+            "黄河入海流。",
+            "欲穷千里目，",
+            "更上一层楼。"
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Ambition",
+            "Kids"
+        ],
+        "difficulty": 2
+    },
+    {
+        "id": "4",
+        "title": "江雪",
+        "dynasty": "唐",
+        "author": "柳宗元",
+        "content": [
+            "千山鸟飞绝，",
+            "万径人踪灭。",
+            "孤舟蓑笠翁，",
+            "独钓寒江雪。"
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Solitude",
+            "Winter"
+        ],
+        "difficulty": 3
+    },
+    {
+        "id": "5",
+        "title": "相思",
+        "dynasty": "唐",
+        "author": "王维",
+        "content": [
+            "红豆生南国，",
+            "春来发几枝。",
+            "愿君多采撷，",
+            "此物最相思。"
+        ],
+        "tags": [
+            "Love",
+            "Tang",
+            "Nature"
+        ],
+        "difficulty": 2
+    }
+]

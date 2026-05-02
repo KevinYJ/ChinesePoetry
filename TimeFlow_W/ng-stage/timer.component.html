@@ -1,0 +1,29 @@
+<section class="timer-section" id="timer-bg">
+    <div class="timer-card">
+        <div class="timer-modes">
+            <button class="mode-btn" [class.active]="mode === 'pomodoro'" (click)="setMode('pomodoro')">番茄钟</button>
+            <button class="mode-btn" [class.active]="mode === 'short_break'" (click)="setMode('short_break')">短休</button>
+            <button class="mode-btn" [class.active]="mode === 'long_break'" (click)="setMode('long_break')">长休</button>
+        </div>
+        
+        <div class="timer-display">
+            <span>{{ displayTime }}</span>
+        </div>
+
+        <div class="timer-controls">
+            <button 
+                class="btn-primary" 
+                (click)="toggleTimer()"
+                [style.transform]="isRunning ? 'translateY(4px)' : 'none'"
+                [style.boxShadow]="isRunning ? 'none' : '0 4px 0 #ebebeb'"
+                [style.color]="mode === 'pomodoro' ? '#ba4949' : (mode === 'short_break' ? '#38858a' : '#397097')">
+                {{ isRunning ? '暂停' : '开始' }}
+            </button>
+            <i class="fas fa-step-forward skip-btn" 
+               [style.display]="isRunning ? 'inline-block' : 'none'" 
+               title="跳过" 
+               (click)="skipTimer()">
+            </i>
+        </div>
+    </div>
+</section>

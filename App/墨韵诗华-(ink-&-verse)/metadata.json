@@ -1,0 +1,9 @@
+
+{
+  "name": "墨韵诗华 (Ink & Verse)",
+  "description": "一个优雅的古诗词学习与鉴赏移动端应用，结合AI技术提供深度解析、意境绘图及虚拟诗人对话功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

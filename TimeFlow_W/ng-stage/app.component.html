@@ -1,0 +1,50 @@
+<div class="app-container">
+  <!-- Main Content Area -->
+  <main class="main-content">
+      <!-- Timer Component -->
+      <app-timer></app-timer>
+
+      <!-- Active Task Info -->
+      <div class="active-task-info">
+          <span>{{ activeTask ? activeTask.title : '当前未选择任务，请在下方点击选择一个任务开始' }}</span>
+      </div>
+
+      <!-- Task List Section -->
+      <section class="task-section">
+          <div class="task-header">
+              <h2>待办任务</h2>
+              <button class="btn-icon" title="任务选项"><i class="fas fa-ellipsis-v"></i></button>
+          </div>
+
+          <div class="task-input-container">
+              <input type="text" [(ngModel)]="newTaskTitle" (keyup.enter)="addTask()" placeholder="添加新任务，按回车保存...">
+              <div class="task-input-actions">
+                  <input type="number" [(ngModel)]="newTaskPomodoros" min="1" max="10" title="预计番茄数">
+                  <span class="pomodoro-icon"><i class="fas fa-clock"></i></span>
+              </div>
+          </div>
+
+          <ul class="task-list">
+              <li *ngFor="let task of tasks" 
+                  class="task-item" 
+                  [class.completed]="task.completed" 
+                  [class.active]="activeTask?.id === task.id"
+                  (click)="selectTask(task.id)">
+                  <div class="task-check" (click)="toggleComplete(task.id, $event)">
+                      <i class="fas fa-check"></i>
+                  </div>
+                  <div class="task-title">{{ task.title }}</div>
+                  <div class="task-meta">
+                      <span class="pomodoro-count">{{ task.pomodorosCompleted }} / {{ task.pomodorosEstimated }}</span>
+                      <button class="btn-delete" (click)="deleteTask(task.id, $event)">
+                          <i class="fas fa-trash"></i>
+                      </button>
+                  </div>
+              </li>
+          </ul>
+      </section>
+  </main>
+</div>
+
+<!-- Audio for alarm -->
+<audio id="alarm-sound" src="https://assets.mixkit.co/active_storage/sfx/933/933-preview.mp3" preload="auto"></audio>

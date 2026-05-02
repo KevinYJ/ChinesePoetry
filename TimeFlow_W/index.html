@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>指尖时光 - Focus To-Do Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Timer Section -->
+            <section class="timer-section" id="timer-bg">
+                <div class="timer-card">
+                    <div class="timer-modes">
+                        <button class="mode-btn active" id="btn-pomodoro">番茄钟</button>
+                        <button class="mode-btn" id="btn-short-break">短休</button>
+                        <button class="mode-btn" id="btn-long-break">长休</button>
+                    </div>
+                    
+                    <div class="timer-display">
+                        <span id="time-left">25:00</span>
+                    </div>
+
+                    <div class="timer-controls">
+                        <button id="btn-start-focus" class="btn-primary">开始</button>
+                        <i class="fas fa-step-forward skip-btn" id="btn-skip" title="跳过" style="display: none;"></i>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Active Task Info -->
+            <div class="active-task-info">
+                <span id="current-task-label">当前未选择任务，请在下方点击选择一个任务开始</span>
+            </div>
+
+            <!-- Task List Section -->
+            <section class="task-section">
+                <div class="task-header">
+                    <h2>待办任务</h2>
+                    <button class="btn-icon" title="任务选项"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+
+                <div class="task-input-container">
+                    <input type="text" id="task-input" placeholder="添加新任务，按回车保存...">
+                    <div class="task-input-actions">
+                        <input type="number" id="task-pomodoros-est" min="1" max="10" value="1" title="预计番茄数">
+                        <span class="pomodoro-icon"><i class="fas fa-clock"></i></span>
+                    </div>
+                </div>
+
+                <ul class="task-list" id="task-list">
+                    <!-- Tasks will be rendered here by JS -->
+                </ul>
+            </section>
+        </main>
+    </div>
+
+    <!-- Audio for alarm -->
+    <audio id="alarm-sound" src="https://assets.mixkit.co/active_storage/sfx/933/933-preview.mp3" preload="auto"></audio>
+
+    <script src="app.js"></script>
+</body>
+</html>

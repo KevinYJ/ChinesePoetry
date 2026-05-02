@@ -1,0 +1,192 @@
+[
+    {
+        "id": "1",
+        "title": "静夜思",
+        "dynasty": "唐",
+        "author": "李白",
+        "content": [
+            "床前明月光，",
+            "疑是地上霜。",
+            "举头望明月，",
+            "低头思故乡。"
+        ],
+        "pinyin": [
+            "chuáng qián míng yuè guāng ,",
+            "yí shì dì shàng shuāng .",
+            "jǔ tóu wàng míng yuè ,",
+            "dī tóu sī gù xiāng ."
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Nostalgia",
+            "Kids"
+        ],
+        "difficulty": 1,
+        "translation": "Moonlight before my bed, Could it be frost on the ground? I lift my head and see the moon, I lower my head and pine for home.",
+        "explanation": {
+            "background": "这首诗是李白在客居他乡时所作。当时诗人远离故乡，夜深人静时，看到皎洁的月光洒在床前，勾起了对家乡的深深思念。",
+            "annotation": "床：指井栏，古代井栏形似床。疑：好像。举头：抬头。",
+            "appreciation": "全诗语言质朴自然，意境深远。诗人通过'明月'这一意象，将个人的思乡之情表达得淋漓尽致。'疑是地上霜'一句，将月光比作霜，既写出了月光的皎洁，也暗示了诗人内心的凄凉。最后两句动作描写，'举头'与'低头'的对比，将思乡之情推向高潮。",
+            "theme": "表达了诗人客居他乡时对故乡深切的思念之情，体现了中国传统文化中'月圆人团圆'的情感寄托。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1532693322450-2cb5c511067d?w=800",
+                "https://images.unsplash.com/photo-1509023464722-18d996393ca8?w=800"
+            ],
+            "video": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+        }
+    },
+    {
+        "id": "2",
+        "title": "春晓",
+        "dynasty": "唐",
+        "author": "孟浩然",
+        "content": [
+            "春眠不觉晓，",
+            "处处闻啼鸟。",
+            "夜来风雨声，",
+            "花落知多少。"
+        ],
+        "pinyin": [
+            "chūn mián bù jué xiǎo ,",
+            "chù chù wén tí niǎo .",
+            "yè lái fēng yǔ shēng ,",
+            "huā luò zhī duō shǎo ."
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Spring",
+            "Kids"
+        ],
+        "difficulty": 1,
+        "translation": "In spring one sleeps, unaware of dawn; everywhere one hears singing birds. In the night came the sound of wind and rain; who knows how many flowers have fallen?",
+        "explanation": {
+            "background": "这是孟浩然的代表作之一，创作于春天的早晨。诗人从睡梦中醒来，听到窗外鸟鸣声声，想起昨夜的风雨，不禁感叹春光易逝。",
+            "annotation": "晓：天亮，早晨。闻：听到。啼鸟：鸟的叫声。夜来：昨夜。知多少：不知有多少。",
+            "appreciation": "这首诗描绘了一个春天早晨的情景，语言清新自然，意境优美。诗人不直接描写春景，而是通过听觉（鸟鸣、风雨声）来表现，给读者留下了丰富的想象空间。'花落知多少'一句，既是对春光易逝的感叹，也体现了诗人对自然的细腻观察和深切感受。",
+            "theme": "表达了诗人对春天美景的喜爱，同时也流露出对时光流逝、春光易逝的淡淡惋惜之情。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=800",
+                "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800"
+            ]
+        }
+    },
+    {
+        "id": "3",
+        "title": "登鹳雀楼",
+        "dynasty": "唐",
+        "author": "王之涣",
+        "content": [
+            "白日依山尽，",
+            "黄河入海流。",
+            "欲穷千里目，",
+            "更上一层楼。"
+        ],
+        "pinyin": [
+            "bái rì yī shān jìn ,",
+            "huáng hé rù hǎi liú .",
+            "yù qióng qiān lǐ mù ,",
+            "gèng shàng yī céng lóu ."
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Ambition",
+            "Kids"
+        ],
+        "difficulty": 2,
+        "translation": "The white sun sets behind the mountains, Can the Yellow River flows into the sea. If you want to see a thousand miles further, Go up another level of the tower.",
+        "explanation": {
+            "background": "这首诗是王之涣早年游历河东（今山西西南）时，登上鹳雀楼有感而作。鹳雀楼旧址在今山西永济市，北眺中条山，南临黄河，视野开阔。",
+            "annotation": "白日：傍晚的太阳。依：顺着，挨着。穷：尽，使达到极点。千里目：眼界宽阔。",
+            "appreciation": "前两句写景，气势磅礴，展现了祖国山河的壮丽；后两句抒情，寓意深刻，告诉人们只有站得高，才能看得远。全诗气势雄浑，意境开阔，是唐诗中的千古绝唱。",
+            "theme": "表现了诗人积极向上、不断进取的精神风貌，以及站得高看得远的哲理。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800",
+                "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800"
+            ]
+        }
+    },
+    {
+        "id": "4",
+        "title": "江雪",
+        "dynasty": "唐",
+        "author": "柳宗元",
+        "content": [
+            "千山鸟飞绝，",
+            "万径人踪灭。",
+            "孤舟蓑笠翁，",
+            "独钓寒江雪。"
+        ],
+        "pinyin": [
+            "qiān shān niǎo fēi jué ,",
+            "wàn jìng rén zōng miè .",
+            "gū zhōu suō lì wēng ,",
+            "dú diào hán jiāng xuě ."
+        ],
+        "tags": [
+            "Nature",
+            "Tang",
+            "Solitude",
+            "Winter"
+        ],
+        "difficulty": 3,
+        "translation": "From hill to hill no bird in flight, From path to path no man in sight. A lonely fisherman in a straw cloak and hat, Is fishing alone in the cold river snow.",
+        "explanation": {
+            "background": "这首诗是柳宗元被贬永州（今湖南零陵）后所作。当时诗人政治上遭受打击，精神上极度孤独痛苦，通过描写寒江独钓的渔翁，寄托了自己的清高与孤傲。",
+            "annotation": "绝：无，没有。万径：所有的路。踪：脚印。蓑笠翁：披蓑衣、戴斗笠的老人。",
+            "appreciation": "这是一幅充满艺术魅力的'寒江独钓图'。前两句勾画出一种浩瀚、孤寂的背景；后两句刻画了渔翁的形象。环境的幽僻清冷与渔翁的顽强孤傲互为衬托，展示了诗人不畏严寒、傲然独立的精神。",
+            "theme": "表达了诗人政治革新失败后孤寂郁愤的心情，同时也表现了他不屈不挠、清高孤傲的精神品质。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1485594050903-8e8ee5326c90?w=800",
+                "https://images.unsplash.com/photo-1518176258769-f227c798150e?w=800"
+            ]
+        }
+    },
+    {
+        "id": "5",
+        "title": "相思",
+        "dynasty": "唐",
+        "author": "王维",
+        "content": [
+            "红豆生南国，",
+            "春来发几枝。",
+            "愿君多采撷，",
+            "此物最相思。"
+        ],
+        "pinyin": [
+            "hóng dòu shēng nán guó ,",
+            "chūn lái fā jǐ zhī .",
+            "yuàn jūn duō cǎi xié ,",
+            "cǐ wù zuì xiāng sī ."
+        ],
+        "tags": [
+            "Love",
+            "Tang",
+            "Nature"
+        ],
+        "difficulty": 2,
+        "translation": "Red beans grow in the southern land, How many branches shoot forth in spring? I hope you gather plenty of them, For this object best symbolizes lovesickness.",
+        "explanation": {
+            "background": "这是王维怀念好友李龟年之作。红豆产于南方，又称'相思子'，古人以此象征爱情或相思。",
+            "annotation": "南国：南方。采撷：采摘。此物：指红豆。",
+            "appreciation": "全诗情调健美高雅，怀思饱满奔放，语言朴素无华而又意味深长。诗人借咏物而寄相思，用红豆这一美好形象，表达了对友人的深切眷念。",
+            "theme": "本诗主要借红豆寄托对友人的深挚思念，是一首咏物寄情的佳作。"
+        },
+        "media": {
+            "images": [
+                "https://images.unsplash.com/photo-1596333468817-64052f50807b?w=800",
+                "https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?w=800"
+            ]
+        }
+    }
+]

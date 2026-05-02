@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ba4949; /* Default to Pomodoro red */
+    color: #333;
+    transition: background-color 0.5s ease;
+}
+
+/* Base utility classes for variable themes */
+.theme-pomodoro { background-color: #ba4949; }
+.theme-shortbreak { background-color: #38858a; }
+.theme-longbreak { background-color: #397097; }
+
+.app-container {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.timer-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+.timer-modes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.mode-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    opacity: 0.8;
+}
+
+.mode-btn.active {
+    background-color: rgba(0, 0, 0, 0.15);
+    font-weight: bold;
+    opacity: 1;
+}
+
+.timer-display {
+    font-size: 100px;
+    font-weight: bold;
+    line-height: 1;
+    margin: 20px 0;
+    font-family: 'Arial Rounded MT Bold', -apple-system, sans-serif;
+}
+
+.timer-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 12px 30px;
+    cursor: pointer;
+    transition: transform 0.1s;
+    color: #ba4949;
+    box-shadow: 0 4px 0 #ebebeb;
+    text-transform: uppercase;
+}
+
+.btn-primary:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+.skip-btn {
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.skip-btn:hover {
+    opacity: 1;
+}
+
+/* Active Task Area */
+.active-task-info {
+    text-align: center;
+    color: white;
+    margin: 20px 0;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* Task Section */
+.task-section {
+    background-color: transparent;
+}
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.6);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.task-header h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.task-input-container {
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 4px rgba(0,0,0,0.1);
+}
+
+.task-input-container input[type="text"] {
+    flex: 1;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.task-input-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-input-actions input[type="number"] {
+    width: 40px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    outline: none;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    cursor: pointer;
+    border-left: 6px solid transparent;
+}
+
+.task-item:hover {
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+.task-item.active {
+    border-left-color: #333; /* Mark selected task */
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.task-check {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid #dfdfdf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-right: 15px;
+    color: transparent;
+}
+
+.task-item.completed .task-check {
+    background-color: #ba4949;
+    border-color: #ba4949;
+    color: white;
+}
+
+.task-title {
+    flex: 1;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.task-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.pomodoro-count {
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-delete {
+    background: none;
+    border: none;
+    color: #ccc;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    color: red;
+}
