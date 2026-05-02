@@ -15,6 +15,7 @@
 - [API 文档](#api-文档)
 - [部署](#部署)
 - [路线图](#路线图)
+- [数据来源](#数据来源)
 
 ---
 
@@ -278,6 +279,21 @@ GET /health
 
 ---
 
+## 数据来源
+
+本项目诗词数据来源于开源数据库 **[chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)**。
+
+该数据库是目前最全的中华古典文集数据库，包含：
+
+- 约 **5.5 万首**唐诗
+- 约 **26 万首**宋诗
+- 约 **2.1 万首**宋词
+- 五代诗词、元曲、诗经、楚辞、四书五经、蒙学等
+
+数据以 JSON 格式分发，遵循 **MIT 许可证**。感谢原作者及所有贡献者的整理与维护。
+
+---
+
 ## 许可证
 
-本项目仅供学习与个人使用。
+本项目仅供学习与个人使用。诗词数据版权归 [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) 原作者所有，遵循 MIT 许可证。
